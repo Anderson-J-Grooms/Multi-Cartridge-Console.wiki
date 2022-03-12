@@ -1,5 +1,5 @@
 Project Team:
-Anderson Grooms, Nathan Martin
+Anderson Grooms, Nathan Martin,
 Mike Wilson, Brad Snyder
 
 Welcome to the Multi-Cartridge-Console wiki!
